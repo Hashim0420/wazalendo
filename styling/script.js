@@ -136,9 +136,12 @@ updateSavings();
 })
 
 
-// 8. Soft scroll-in reveal for cards & sections
+// 8. Smooth scroll-in reveal across ALL 8 pages
 const revealTargets = document.querySelectorAll(
-  ".card, .quote-card, .step, .stat, .profile-card, .deposit-card, .notice-banner"
+  ".section__head, .card, .quote-card, .step, .stat, .profile-card, " +
+  ".deposit-card, .notice-banner, .timeline__item, .value-chip, " +
+  ".license-box, .table-wrap, .checklist-card, .form-card, " +
+  ".download-item, .faq-item, .map-box, .branch-item, .calc, .momo-strip"
 );
 
 revealTargets.forEach((el) => el.classList.add("reveal"));
@@ -152,7 +155,7 @@ const observer = new IntersectionObserver(
       }
     });
   },
-  { threshold: 0.12 }
+  { threshold: 0.08, rootMargin: "0px 0px -30px 0px" }
 );
 
 revealTargets.forEach((el) => observer.observe(el));
