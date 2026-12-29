@@ -171,6 +171,59 @@ a {
   backdrop-filter: blur(8px);
 }
 
+/* =========================================
+   Transparent Navbar Over Hero Video
+   ========================================= */
+.header--overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: transparent;
+  border-bottom-color: transparent;
+  backdrop-filter: none;
+  transition: background 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* White links while sitting over the video */
+.header--overlay .nav__link {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.header--overlay .nav__link:hover,
+.header--overlay .nav__link.is-active {
+  color: var(--gold);
+}
+
+.header--overlay .nav-toggle span {
+  background: var(--white);
+}
+
+/* Solid navbar after scrolling down */
+.header--overlay.is-scrolled {
+  background: var(--white);       /* Change to var(--emerald-dark) if you prefer dark green */
+  border-bottom-color: var(--border);
+  box-shadow: 0 6px 20px rgba(2, 44, 34, 0.12);
+}
+
+.header--overlay.is-scrolled .nav__link {
+  color: var(--text);
+}
+
+.header--overlay.is-scrolled .nav__link:hover,
+.header--overlay.is-scrolled .nav__link.is-active {
+  color: var(--emerald);
+}
+
+.header--overlay.is-scrolled .nav-toggle span {
+  background: var(--emerald-dark);
+}
+
+/* Give hero extra top breathing room so the headline sits below the fixed navbar */
+.hero {
+  padding: 150px 0 110px;
+}
+
 .header__inner {
   display: flex;
   align-items: center;
@@ -259,9 +312,40 @@ align-items: center;
    5. Hero & Side Highlight Card
    ========================================= */
 .hero {
-  background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%);
+  position: relative;           /* Keeps video locked inside the hero */
+  overflow: hidden;             /* Crops any overflowing video edges */
+  background: var(--emerald-dark);
   color: var(--white);
-  padding: 84px 0 96px;
+  padding: 96px 0 108px;
+}
+
+.hero__video {
+  position: absolute;
+  inset: 0;                     /* Stretches top, right, bottom, left to 0 */
+  width: 100%;
+  height: 100%;
+  object-fit: cover;            /* Fills widescreen smoothly without stretching */
+  z-index: 0;
+}
+
+.hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(2, 44, 34, 0.85) 0%,
+    rgba(6, 78, 59, 0.65) 100%
+  );
+  z-index: 1;
+}
+
+.hero__grid {
+  position: relative;
+  z-index: 2;                   /* Sits on top of the video & overlay */
+  display: grid;
+  grid-template-columns: 1.3fr 0.85fr;
+  gap: 48px;
+  align-items: center;
 }
 
 .hero__grid {
