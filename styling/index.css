@@ -183,16 +183,15 @@ a {
 }
 
 .brand__mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 10px;
-  background: var(--emerald);
-  color: var(--gold);
-  font-family: "Playfair Display", serif;
-  font-weight: 700;
-  font-size: 1.4rem;
-  display: grid;
-  place-items: center;
+display: flex;
+align-items: center;
+}
+
+.brand__mark img {
+  height: 48px;       /* Adjust this number to resize your logo */
+  width: auto;        /* Keeps the logo from stretching */
+  object-fit: contain;
+  display: block;
 }
 
 .brand__text {
