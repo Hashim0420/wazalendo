@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crestline SACCO | Save Smart, Grow Together</title>
+  <meta name="description" content="Trusted member-owned Savings and Credit Cooperative offering fair loans, high-yield savings, and annual dividends." />
+
+  <!-- Fonts: Playfair Display (prestige headings) + Plus Jakarta Sans (clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styling/index.css"/>
+</head>
+<body>
+
+  <!-- Top Announcement Strip -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Security Alert: We will never ask for your PIN or OTP over the phone.</span>
+      <a href="resources.html#agm" class="topbar__link">2026 AGM Notice →</a>
+    </div>
+  </div>
+
+  <!-- Shared Navbar -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark">C</span>
+        <span class="brand__text">
+          <strong>Crestline</strong>
+          <small>SACCO</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link is-active">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="savings.html" class="nav__link">Savings</a>
+        <a href="loans.html" class="nav__link">Loans</a>
+        <a href="shares.html" class="nav__link">Shares</a>
+        <a href="resources.html" class="nav__link">Resources</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="membership.html" class="btn btn--gold btn--sm nav__cta">Join Now</a>
+      </nav>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Hero Section -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="eyebrow">Member-Owned • Regulated • Transparent</span>
+          <h1>Build lasting wealth with a SACCO that puts members first.</h1>
+          <p class="hero__lead">
+            Save steadily, earn annual dividends, and access affordable loans backed by your community—right from your phone or nearest branch.
+          </p>
+          <div class="hero__actions">
+            <a href="membership.html" class="btn btn--gold btn--lg">Become a Member</a>
+            <a href="#calculator" class="btn btn--outline-light btn--lg">Calculate a Loan</a>
+          </div>
+          <p class="hero__note">Licensed &amp; supervised cooperative • USSD: <strong>*284*90#</strong></p>
+        </div>
+
+        <aside class="hero__card" aria-label="Quick member highlight">
+          <div class="hero-stat-card">
+            <span class="hero-stat-card__label">2025 Annual Dividend</span>
+            <strong class="hero-stat-card__value">12.5%</strong>
+            <p class="hero-stat-card__sub">Paid directly to active member share accounts.</p>
+            <div class="hero-stat-card__divider"></div>
+            <div class="hero-stat-card__row">
+              <span>Loan Approval</span>
+              <strong>Within 48 hrs</strong>
+            </div>
+            <div class="hero-stat-card__row">
+              <span>Minimum Share</span>
+              <strong>UGX 50,000</strong>
+            </div>
+            <a href="shares.html" class="hero-stat-card__link">See dividend history →</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 2. Trust Stats Bar -->
+    <section class="stats-bar" aria-label="SACCO key figures">
+      <div class="container stats-bar__grid">
+        <div class="stat">
+          <strong class="stat__num">14,500+</strong>
+          <span class="stat__label">Active Members</span>
+        </div>
+        <div class="stat">
+          <strong class="stat__num">UGX 18.2B</strong>
+          <span class="stat__label">Total Savings</span>
+        </div>
+        <div class="stat">
+          <strong class="stat__num">UGX 12.6B</strong>
+          <span class="stat__label">Loans Disbursed</span>
+        </div>
+        <div class="stat">
+          <strong class="stat__num">16 Years</strong>
+          <span class="stat__label">Serving Our Community</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Products Snapshot -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">What We Offer</span>
+          <h2>Simple products built for real goals</h2>
+          <p>Whether you are saving for school fees, expanding a business, or investing in shares, everything is clear and transparent.</p>
+        </div>
+
+        <div class="card-grid card-grid--3">
+          <article class="card">
+            <div class="card__icon">01</div>
+            <h3>Savings Accounts</h3>
+            <p>Ordinary, Fixed Deposit, Target Goal, Junior, and Group/Chama accounts with competitive annual returns.</p>
+            <ul class="card__list">
+              <li>Up to <strong>10% p.a.</strong> on fixed deposits</li>
+              <li>Instant Mobile Money deposits</li>
+            </ul>
+            <a href="savings.html" class="card__link">Explore savings →</a>
+          </article>
+
+          <article class="card card--featured">
+            <div class="card__icon">02</div>
+            <h3>Member Loans</h3>
+            <p>Personal, Business/SME, Education, Agricultural, and Emergency loans with fair, predictable terms.</p>
+            <ul class="card__list">
+              <li>Borrow up to <strong>3× your savings</strong></li>
+              <li>Flexible repayment up to 48 months</li>
+            </ul>
+            <a href="loans.html" class="card__link">Explore loans →</a>
+          </article>
+
+          <article class="card">
+            <div class="card__icon">03</div>
+            <h3>Share Capital</h3>
+            <p>Every share makes you a co-owner with AGM voting rights and a yearly share of the SACCO's surplus.</p>
+            <ul class="card__list">
+              <li><strong>UGX 50,000</strong> per share</li>
+              <li>Consistent annual dividend payouts</li>
+            </ul>
+            <a href="shares.html" class="card__link">Explore shares →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Loan & Savings Calculator Preview -->
+    <section class="section section--tinted" id="calculator">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Plan Before You Apply</span>
+          <h2>Loan &amp; Savings Calculator</h2>
+          <p>Estimate your monthly loan repayment or project how much your savings will grow in UGX.</p>
+        </div>
+
+        <div class="calc">
+          <div class="calc__tabs" role="tablist">
+            <button class="calc__tab is-active" data-calc-tab="loan" role="tab" aria-selected="true">Loan Estimator</button>
+            <button class="calc__tab" data-calc-tab="savings" role="tab" aria-selected="false">Savings Projection</button>
+          </div>
+
+          <!-- Loan Tab -->
+          <div class="calc__panel is-active" id="calc-loan">
+            <div class="calc__grid">
+              <div class="calc__controls">
+                <label class="field">
+                  <span class="field__row">
+                    <span>Loan Amount</span>
+                    <strong id="loan-amount-display">UGX 5,000,000</strong>
+                  </span>
+                  <input type="range" id="loan-amount" min="500000" max="50000000" step="250000" value="5000000" />
+                </label>
+
+                <label class="field">
+                  <span class="field__row">
+                    <span>Repayment Period</span>
+                    <strong id="loan-term-display">12 months</strong>
+                  </span>
+                  <input type="range" id="loan-term" min="3" max="48" step="1" value="12" />
+                </label>
+
+                <div class="field-row-2">
+                  <label class="field">
+                    <span>Annual Interest (%)</span>
+                    <input type="number" id="loan-rate" value="18" min="1" max="40" step="0.5" />
+                  </label>
+                  <label class="field">
+                    <span>Interest Method</span>
+                    <select id="loan-method">
+                      <option value="reducing">Reducing Balance</option>
+                      <option value="flat">Flat Rate</option>
+                    </select>
+                  </label>
+                </div>
+              </div>
+
+              <div class="calc__result">
+                <span class="calc__result-label">Estimated Monthly Payment</span>
+                <strong class="calc__result-main" id="loan-monthly">UGX 458,400</strong>
+                <div class="calc__breakdown">
+                  <div>
+                    <span>Principal</span>
+                    <strong id="loan-principal">UGX 5,000,000</strong>
+                  </div>
+                  <div>
+                    <span>Total Interest</span>
+                    <strong id="loan-interest">UGX 500,800</strong>
+                  </div>
+                  <div>
+                    <span>Total Payable</span>
+                    <strong id="loan-total">UGX 5,500,800</strong>
+                  </div>
+                </div>
+                <a href="loans.html" class="btn btn--gold btn--full">View Full Loan Options</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Savings Tab -->
+          <div class="calc__panel" id="calc-savings">
+            <div class="calc__grid">
+              <div class="calc__controls">
+                <label class="field">
+                  <span class="field__row">
+                    <span>Monthly Deposit</span>
+                    <strong id="save-monthly-display">UGX 300,000</strong>
+                  </span>
+                  <input type="range" id="save-monthly" min="50000" max="5000000" step="50000" value="300000" />
+                </label>
+
+                <label class="field">
+                  <span class="field__row">
+                    <span>Duration</span>
+                    <strong id="save-years-display">3 years</strong>
+                  </span>
+                  <input type="range" id="save-years" min="1" max="10" step="1" value="3" />
+                </label>
+
+                <label class="field">
+                  <span>Expected Annual Return (%)</span>
+                  <input type="number" id="save-rate" value="10" min="1" max="25" step="0.5" />
+                </label>
+              </div>
+
+              <div class="calc__result">
+                <span class="calc__result-label">Projected Maturity Value</span>
+                <strong class="calc__result-main" id="save-total">UGX 12,534,547</strong>
+                <div class="calc__breakdown">
+                  <div>
+                    <span>Total Deposited</span>
+                    <strong id="save-deposited">UGX 10,800,000</strong>
+                  </div>
+                  <div>
+                    <span>Estimated Returns</span>
+                    <strong id="save-earned">UGX 1,734,547</strong>
+                  </div>
+                </div>
+                <a href="savings.html" class="btn btn--gold btn--full">Explore Savings Plans</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. How to Join (3 Steps) -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Simple Onboarding</span>
+          <h2>Join in 3 easy steps</h2>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step">
+            <span class="step__num">1</span>
+            <h3>Complete Registration</h3>
+            <p>Fill out the online membership form or visit any branch with your National ID and two passport photos.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">2</span>
+            <h3>Buy Shares &amp; Save</h3>
+            <p>Activate your account with a minimum share purchase and deposit conveniently via Mobile Money or branch cash.</p>
+          </div>
+          <div class="step">
+            <span class="step__num">3</span>
+            <h3>Grow &amp; Borrow</h3>
+            <p>Earn annual dividends, vote at the AGM, and unlock low-interest loans tailored to your savings history.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Mobile Money Strip -->
+    <section class="section section--dark">
+      <div class="container momo-strip">
+        <div>
+          <span class="eyebrow">Bank From Anywhere</span>
+          <h2>Deposit &amp; repay via MTN MoMo, Airtel Money, or USSD</h2>
+          <p>Dial <strong>*284*90#</strong> on any phone to check your balance, buy shares, deposit savings, or pay a loan installment in seconds.</p>
+        </div>
+        <div class="momo-strip__badges">
+          <div class="momo-badge">MTN MoMo Pay<br /><strong>Code: 123456</strong></div>
+          <div class="momo-badge">Airtel Money<br /><strong>Code: 654321</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Member Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Member Voices</span>
+          <h2>Trusted by members across every stage of life</h2>
+        </div>
+
+        <div class="card-grid card-grid--3">
+          <blockquote class="quote-card">
+            <p>“My business loan was approved in two days, allowing me to restock my hardware shop ahead of peak season.”</p>
+            <footer><strong>Sarah Namukasa</strong><span>Hardware Trader • Member since 2019</span></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“Saving automatically for school fees took all the stress out of January. And the annual dividend is a real bonus.”</p>
+            <footer><strong>David Okello</strong><span>Civil Engineer • Member since 2017</span></footer>
+          </blockquote>
+          <blockquote class="quote-card">
+            <p>“I love that I can check my loan balance and deposit with MoMo without leaving my workplace.”</p>
+            <footer><strong>Grace Atim</strong><span>Agri-entrepreneur • Member since 2021</span></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Latest Notice Banner -->
+    <section class="section section--tinted">
+      <div class="container notice-banner">
+        <div>
+          <span class="eyebrow eyebrow--dark">Latest Notice</span>
+          <h3>Annual General Meeting (AGM) — Saturday, March 28, 2027</h3>
+          <p>Download the 2026 audited financial summary, agenda, and proxy forms before the meeting.</p>
+        </div>
+        <a href="resources.html" class="btn btn--emerald">Open Resources Hub</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand brand--light">
+          <span class="brand__mark">C</span>
+          <span class="brand__text">
+            <strong>Crestline</strong>
+            <small>SACCO</small>
+          </span>
+        </a>
+        <p>A member-owned Savings and Credit Cooperative committed to financial dignity, growth, and transparency.</p>
+        <p class="footer__meta">Reg. No: XXXX/RCS • Supervised Cooperative</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About &amp; Governance</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="resources.html">Reports &amp; Downloads</a></li>
+          <li><a href="contact.html">Contact &amp; Branches</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Products</h4>
+        <ul class="footer__links">
+          <li><a href="savings.html">Savings Accounts</a></li>
+          <li><a href="loans.html">Loan Products</a></li>
+          <li><a href="shares.html">Share Capital &amp; Dividends</a></li>
+          <li><a href="index.html#calculator">Loan Calculator</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Reach Us</h4>
+        <p>Plot 12, Main Street<br />Mukono Municipality, Uganda</p>
+        <p>Tel: +256 700 000 000<br />Email: info@crestlinesacco.ug</p>
+        <p>Mon–Fri: 8:30 AM – 5:00 PM<br />Sat: 9:00 AM – 1:00 PM</p>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2026 Crestline SACCO. All rights reserved.</span>
+        <span>Privacy Policy • Terms of Service</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Chat -->
+  <a href="https://wa.me/256700000000" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    WhatsApp
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
