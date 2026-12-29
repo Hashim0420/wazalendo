@@ -112,13 +112,13 @@
 
 /* 5. Photo behind the green header on inner pages */
 .page-header[class*="page-header--"] { background-color: var(--emerald-dark); background-size: cover; background-position: center; }
-.page-header--about { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/branch-opening.webp"); }
-.page-header--savings { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/member-meeting.webp"); }
-.page-header--loans { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/road-machines.webp"); }
-.page-header--shares { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/agm-members.webp"); }
-.page-header--membership { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/members-tent.webp"); }
-.page-header--resources { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/agm-stage.webp"); }
-.page-header--contact { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/head-office.webp"); }
+.page-header--about { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/branch-opening.webp"); }
+.page-header--savings { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/member-meeting.webp"); }
+.page-header--loans { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/road-machines.webp"); }
+.page-header--shares { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/agm-members.webp"); }
+.page-header--membership { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/members-tent.webp"); }
+.page-header--resources { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/agm-stage.webp"); }
+.page-header--contact { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/head-office.webp"); }
 
 @media (max-width: 900px) {
   .photo-split { grid-template-columns: 1fr; gap: 32px; }
