@@ -6,11 +6,10 @@
   <title>Crestline SACCO | Save Smart, Grow Together</title>
   <meta name="description" content="Trusted member-owned Savings and Credit Cooperative offering fair loans, high-yield savings, and annual dividends." />
 
-  <!-- Fonts: Playfair Display (prestige headings) + Plus Jakarta Sans (clean UI) -->
+  <!-- Fonts: Playfair Display (prestige headings) + Manrope Jakarta Sans (clean UI) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styling/index.css"/>
 </head>
 <body>
@@ -50,6 +49,13 @@
   <main>
     <!-- 1. Hero Section -->
     <section class="hero">
+
+    <video class="hero__video" autoplay muted loop playsinline poster="./images/hero-fallback.jpg">
+    <source src="./videos/hero-bg.mp4" type="video/mp4" />
+   </video>
+   <!-- Dark Emerald Tint (keeps text easy to read) -->
+   <div class="hero__overlay"></div>
+
       <div class="container hero__grid">
         <div class="hero__content">
           <span class="eyebrow">Member-Owned • Regulated • Transparent</span>
@@ -141,7 +147,7 @@
           <article class="card">
             <div class="card__icon">03</div>
             <h3>Share Capital</h3>
-            <p>Every share makes you a co-owner with AGM voting rights and a yearly share of the SACCO's surplus.</p>
+            <p>Every share makes you a co-owner with AGM voting rights and a yearly share of the SACCO's surManrope.</p>
             <ul class="card__list">
               <li><strong>UGX 50,000</strong> per share</li>
               <li>Consistent annual dividend payouts</li>
@@ -357,15 +363,12 @@
     <div class="container footer__grid">
       <div class="footer__brand">
         <a href="index.html" class="brand brand--light">
-          <span class="brand__mark">C</span>
-          <span class="brand__text">
-            <strong>Crestline</strong>
-            <small>SACCO</small>
-          </span>
+          <span class="brand__mark"><img src="./images/logos.png" alt="sacco logo" /></span>
         </a>
         <p>A member-owned Savings and Credit Cooperative committed to financial dignity, growth, and transparency.</p>
         <p class="footer__meta">Reg. No: XXXX/RCS • Supervised Cooperative</p>
       </div>
+          
 
       <div>
         <h4>Quick Links</h4>
