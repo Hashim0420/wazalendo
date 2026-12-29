@@ -948,3 +948,86 @@ align-items: center;
   max-width: 640px;
   font-size: 0.95rem;
 }
+
+
+/* =========================================
+   14. Tags, Tables & Deposit Grid (Shared)
+   ========================================= */
+.tag {
+  display: inline-block;
+  align-self: flex-start;
+  background: var(--emerald-soft);
+  color: var(--emerald);
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  margin-bottom: 14px;
+}
+
+.tag--gold {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.table-wrap {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+.data-table th {
+  background: var(--emerald-dark);
+  color: var(--gold);
+  text-align: left;
+  padding: 15px 18px;
+  font-weight: 700;
+}
+
+.data-table td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.data-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.data-table tbody tr:hover {
+  background: var(--emerald-soft);
+}
+
+.deposit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.deposit-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--emerald);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+.deposit-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 8px;
+}
+
+.deposit-card p {
+  font-size: 0.92rem;
+  color: var(--muted);
+}
