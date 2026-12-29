@@ -1069,3 +1069,153 @@ align-items: center;
   gap: 24px;
   text-align: center;
 }
+
+
+/* =========================================
+   16. Forms, Downloads, FAQs & Contact
+   ========================================= */
+.form-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 36px;
+  box-shadow: var(--shadow);
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.form-card--left {
+  max-width: 100%;
+  margin: 0;
+}
+
+.form-card h2 {
+  margin: 6px 0 22px;
+}
+
+.form-card input[type="text"],
+.form-card input[type="tel"],
+.form-card input[type="email"],
+.form-card select,
+.form-card textarea {
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.form-note {
+  text-align: center;
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-top: 12px;
+}
+
+.download-list {
+  display: grid;
+  gap: 14px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.download-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--gold);
+  border-radius: 10px;
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  box-shadow: var(--shadow);
+}
+
+.download-item strong {
+  display: block;
+  color: var(--emerald-dark);
+}
+
+.download-item span {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px 22px;
+  box-shadow: var(--shadow);
+}
+
+.faq-item summary {
+  font-weight: 700;
+  color: var(--emerald-dark);
+  cursor: pointer;
+}
+
+.faq-item p {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: start;
+}
+
+.map-box {
+  background: var(--emerald-dark);
+  color: var(--gold);
+  border-radius: var(--radius);
+  height: 260px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.map-box span {
+  color: #d1fae5;
+  font-weight: 400;
+  font-size: 0.88rem;
+}
+
+.branch-list {
+  display: grid;
+  gap: 14px;
+}
+
+.branch-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--emerald);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+
+.branch-item h3 {
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.branch-item p {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
