@@ -1,0 +1,131 @@
+/* Photo styles only. Loaded after index.css.
+   To undo: remove the photos.css and photos.js lines from the pages. */
+
+/* 1. Photo on top of a card (zooms on hover) */
+.card__photo {
+  margin: -30px -30px 22px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 12px 12px 0 0;
+  background: var(--emerald-dark);
+}
+
+.card__photo img,
+.photo-split__frame img,
+.photo-wide img,
+.photo-tile img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover .card__photo img,
+.photo-split__frame:hover img,
+.photo-tile:hover img { transform: scale(1.06); }
+
+/* 2. Tall photo beside text */
+.photo-split {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.photo-split__frame {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--emerald-dark);
+}
+
+.photo-caption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 8px 16px;
+  background: rgba(2, 44, 34, 0.9);
+  color: var(--white);
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+.photo-split h2 { font-size: clamp(1.8rem, 3vw, 2.4rem); margin: 8px 0 16px; }
+.photo-split p { color: var(--muted); max-width: 500px; margin-bottom: 24px; }
+
+/* 3. Wide photo (About page) */
+.photo-wide {
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  border-radius: var(--radius);
+  margin-bottom: 56px;
+}
+
+/* 4. Photo gallery, click to enlarge */
+.photo-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+.photo-tile {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--emerald-dark);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.photo-tile:focus-visible,
+.photo-box button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+.photo-box {
+  width: min(1000px, 94vw);
+  max-height: 94vh;
+  margin: auto;
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--emerald-dark);
+  color: var(--white);
+}
+
+.photo-box::backdrop { background: rgba(2, 44, 34, 0.85); }
+.photo-box img { display: block; width: 100%; max-height: 76vh; object-fit: contain; }
+.photo-box p { padding: 18px 76px 18px 22px; }
+
+.photo-box button {
+  position: absolute;
+  right: 10px;
+  bottom: 9px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: none;
+  color: var(--gold);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+/* 5. Photo behind the green header on inner pages */
+.page-header[class*="page-header--"] { background-color: var(--emerald-dark); background-size: cover; background-position: center; }
+.page-header--about { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/branch-opening.webp"); }
+.page-header--savings { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/member-meeting.webp"); }
+.page-header--loans { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/road-machines.webp"); }
+.page-header--shares { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/agm-members.webp"); }
+.page-header--membership { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/members-tent.webp"); }
+.page-header--resources { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/agm-stage.webp"); }
+.page-header--contact { background-image: linear-gradient(100deg, rgba(2, 44, 34, 0.94), rgba(6, 78, 59, 0.62)), url("../images/photos/head-office.webp"); }
+
+@media (max-width: 900px) {
+  .photo-split { grid-template-columns: 1fr; gap: 32px; }
+  .photo-split__frame { aspect-ratio: 4 / 3; }
+  .photo-wide { aspect-ratio: 16 / 10; margin-bottom: 36px; }
+}
+
+@media (max-width: 520px) {
+  .photo-grid { grid-template-columns: 1fr; }
+}
