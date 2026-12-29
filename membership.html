@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership | Crestline SACCO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styling/index.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Security Alert: We will never ask for your PIN or OTP over the phone.</span>
+      <a href="resources.html#agm" class="topbar__link">2026 AGM Notice →</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark"><img src="./images/logos.png" alt="sacco logo" /></span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="savings.html" class="nav__link">Savings</a>
+        <a href="loans.html" class="nav__link">Loans</a>
+        <a href="shares.html" class="nav__link">Shares</a>
+        <a href="resources.html" class="nav__link">Resources</a>
+        <a href="contact.html" class="nav__link">Contact</a>
+        <a href="membership.html" class="btn btn--gold btn--sm nav__cta">Join Now</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Membership</p>
+        <h1>Join a community built for your growth</h1>
+        <p class="page-header__lead">Open to individuals, salaried employees, business owners, and registered groups across Uganda.</p>
+      </div>
+    </section>
+
+    <!-- Requirements & Fees -->
+    <section class="section">
+      <div class="container">
+        <div class="split-2">
+          <div class="checklist-card">
+            <span class="eyebrow eyebrow--dark">Requirements</span>
+            <h3>What you need to join</h3>
+            <ul class="checklist">
+              <li>18 years or older (groups &amp; minors via guardian)</li>
+              <li>Valid National ID (copy)</li>
+              <li>2 recent passport-size photographs</li>
+              <li>Next of kin details (name, relation, phone)</li>
+            </ul>
+          </div>
+          <div class="checklist-card">
+            <span class="eyebrow eyebrow--dark">Onboarding Fees</span>
+            <h3>One-time starter payments</h3>
+            <ul class="checklist">
+              <li>Membership / registration fee: <strong>UGX 20,000</strong></li>
+              <li>Minimum share capital (2 shares): <strong>UGX 100,000</strong></li>
+              <li>Opening savings deposit: <strong>UGX 20,000</strong></li>
+              <li>Total to get started: <strong>UGX 140,000</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Member Benefits -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Why Join</span>
+          <h2>Member benefits</h2>
+        </div>
+        <div class="card-grid card-grid--3">
+          <article class="card"><h3>Affordable Loans</h3><p>Access up to 3× your savings at fair reducing-balance rates.</p></article>
+          <article class="card"><h3>Annual Dividends</h3><p>Earn yearly returns on every share you hold when the SACCO makes a surplus.</p></article>
+          <article class="card"><h3>Mobile Convenience</h3><p>Deposit, check balances, and repay loans anytime with MoMo, Airtel, or USSD.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Online Membership Form -->
+    <section class="section" id="apply">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">Apply Online</span>
+          <h2>Membership application form</h2>
+          <p>Fill out your details below. Our member relations team will contact you to complete verification.</p>
+        </div>
+
+        <form class="form-card" id="membership-form">
+          <div class="field-row-2">
+            <label class="field">
+              <span>Full Name *</span>
+              <input type="text" name="fullname" placeholder="e.g. John Mukasa" required />
+            </label>
+            <label class="field">
+              <span>Phone Number *</span>
+              <input type="tel" name="phone" placeholder="+256 7XX XXX XXX" required />
+            </label>
+          </div>
+
+          <div class="field-row-2">
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" name="email" placeholder="you@example.com" />
+            </label>
+            <label class="field">
+              <span>National ID (NIN) *</span>
+              <input type="text" name="nin" placeholder="CM / CFXXXXXXXXXXXX" required />
+            </label>
+          </div>
+
+          <div class="field-row-2">
+            <label class="field">
+              <span>Membership Type</span>
+              <select name="type">
+                <option value="individual">Individual Member</option>
+                <option value="group">Group / Chama</option>
+                <option value="junior">Junior (Parent/Guardian)</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Occupation / Business</span>
+              <input type="text" name="occupation" placeholder="e.g. Trader, Teacher, Engineer" />
+            </label>
+          </div>
+
+          <div class="field-row-2">
+            <label class="field">
+              <span>Next of Kin Name *</span>
+              <input type="text" name="kin" placeholder="Full name" required />
+            </label>
+            <label class="field">
+              <span>Next of Kin Phone *</span>
+              <input type="tel" name="kin_phone" placeholder="+256 7XX XXX XXX" required />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Physical Address / District</span>
+            <input type="text" name="address" placeholder="e.g. Mukono Municipality" />
+          </label>
+
+          <button type="submit" class="btn btn--gold btn--lg btn--full">Submit Application</button>
+          <p class="form-note">By submitting, you agree to our membership terms and privacy policy.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand brand--light">
+          <span class="brand__mark"><img src="./images/logos.png" alt="sacco logo" /></span>
+        </a>
+        <p>A member-owned Savings and Credit Cooperative committed to financial dignity, growth, and transparency.</p>
+        <p class="footer__meta">Reg. No: XXXX/RCS • Supervised Cooperative</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About &amp; Governance</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="resources.html">Reports &amp; Downloads</a></li>
+          <li><a href="contact.html">Contact &amp; Branches</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul class="footer__links">
+          <li><a href="savings.html">Savings Accounts</a></li>
+          <li><a href="loans.html">Loan Products</a></li>
+          <li><a href="shares.html">Share Capital &amp; Dividends</a></li>
+          <li><a href="index.html#calculator">Loan Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <p>Plot 12, Main Street<br />Mukono Municipality, Uganda</p>
+        <p>Tel: +256 700 000 000<br />Email: info@crestlinesacco.ug</p>
+        <p>Mon–Fri: 8:30 AM – 5:00 PM<br />Sat: 9:00 AM – 1:00 PM</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2026 Crestline SACCO. All rights reserved.</span>
+        <span>Privacy Policy • Terms of Service</span>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/256700000000" class="whatsapp-fab" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Branches | Crestline SACCO</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styling/index.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span>Security Alert: We will never ask for your PIN or OTP over the phone.</span>
+      <a href="resources.html#agm" class="topbar__link">2026 AGM Notice →</a>
+    </div>
+  </div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="brand">
+        <span class="brand__mark"><img src="./images/logos.png" alt="sacco logo" /></span>
+      </a>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav__link">Home</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="savings.html" class="nav__link">Savings</a>
+        <a href="loans.html" class="nav__link">Loans</a>
+        <a href="shares.html" class="nav__link">Shares</a>
+        <a href="resources.html" class="nav__link">Resources</a>
+        <a href="contact.html" class="nav__link is-active">Contact</a>
+        <a href="membership.html" class="btn btn--gold btn--sm nav__cta">Join Now</a>
+      </nav>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Contact &amp; Branches</p>
+        <h1>We're here to help</h1>
+        <p class="page-header__lead">Reach out with questions about accounts, loans, shares, or member feedback.</p>
+      </div>
+    </section>
+
+    <!-- Quick Contact Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="deposit-grid">
+          <div class="deposit-card">
+            <h3>Call Us</h3>
+            <p>+256 700 000 000<br />+256 390 000 000</p>
+          </div>
+          <div class="deposit-card">
+            <h3>WhatsApp</h3>
+            <p>Instant member support<br /><strong>+256 700 000 000</strong></p>
+          </div>
+          <div class="deposit-card">
+            <h3>Email</h3>
+            <p>info@crestlinesacco.ug<br />loans@crestlinesacco.ug</p>
+          </div>
+          <div class="deposit-card">
+            <h3>Hours</h3>
+            <p>Mon–Fri: 8:30 AM – 5:00 PM<br />Sat: 9:00 AM – 1:00 PM</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form + Map & Branches -->
+    <section class="section section--tinted">
+      <div class="container contact-grid">
+        <form class="form-card form-card--left" id="contact-form">
+          <span class="eyebrow eyebrow--dark">Send a Message</span>
+          <h2>Quick inquiry</h2>
+
+          <label class="field">
+            <span>Your Name *</span>
+            <input type="text" name="name" placeholder="Full name" required />
+          </label>
+          <label class="field">
+            <span>Phone or Email *</span>
+            <input type="text" name="contact" placeholder="+256 7XX... or email" required />
+          </label>
+          <label class="field">
+            <span>Topic</span>
+            <select name="topic">
+              <option>General Inquiry</option>
+              <option>Loans &amp; Eligibility</option>
+              <option>Savings &amp; Fixed Deposits</option>
+              <option>Shares &amp; Dividends</option>
+              <option>Complaint / Feedback</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Message *</span>
+            <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </label>
+          <button type="submit" class="btn btn--emerald btn--full">Send Message</button>
+        </form>
+
+        <div>
+          <div class="map-box">
+            <p>Google Maps Embed Placeholder<br /><span>Paste your branch Google Maps &lt;iframe&gt; here</span></p>
+          </div>
+
+          <div class="branch-list">
+            <div class="branch-item">
+              <h3>Main Branch — Mukono</h3>
+              <p>Plot 12, Main Street, Mukono Municipality, Uganda</p>
+            </div>
+            <div class="branch-item">
+              <h3>Kampala Liaison Desk</h3>
+              <p>Plot 45, Kampala Road (Service Desk)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complaints & Whistleblowing Box -->
+    <section class="section">
+      <div class="container">
+        <div class="notice-banner">
+          <div>
+            <span class="eyebrow eyebrow--dark">Confidential Channel</span>
+            <h3>Member feedback &amp; complaints</h3>
+            <p>Have a concern about service or conduct? Email our Supervisory Committee directly at <strong>oversight@crestlinesacco.ug</strong>.</p>
+          </div>
+          <a href="mailto:oversight@crestlinesacco.ug" class="btn btn--gold">Email Oversight</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a href="index.html" class="brand brand--light">
+          <span class="brand__mark"><img src="./images/logos.png" alt="sacco logo" /></span>
+        </a>
+        <p>A member-owned Savings and Credit Cooperative committed to financial dignity, growth, and transparency.</p>
+        <p class="footer__meta">Reg. No: XXXX/RCS • Supervised Cooperative</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer__links">
+          <li><a href="about.html">About &amp; Governance</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="resources.html">Reports &amp; Downloads</a></li>
+          <li><a href="contact.html">Contact &amp; Branches</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Products</h4>
+        <ul class="footer__links">
+          <li><a href="savings.html">Savings Accounts</a></li>
+          <li><a href="loans.html">Loan Products</a></li>
+          <li><a href="shares.html">Share Capital &amp; Dividends</a></li>
+          <li><a href="index.html#calculator">Loan Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reach Us</h4>
+        <p>Plot 12, Main Street<br />Mukono Municipality, Uganda</p>
+        <p>Tel: +256 700 000 000<br />Email: info@crestlinesacco.ug</p>
+        <p>Mon–Fri: 8:30 AM – 5:00 PM<br />Sat: 9:00 AM – 1:00 PM</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <span>© 2026 Crestline SACCO. All rights reserved.</span>
+        <span>Privacy Policy • Terms of Service</span>
+      </div>
+    </div>
+  </footer>
+  <a href="https://wa.me/256700000000" class="whatsapp-fab" target="_blank" rel="noopener">WhatsApp</a>
+</body>
+</html>
