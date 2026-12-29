@@ -233,6 +233,14 @@ a {
 .header--overlay.is-scrolled .nav__link.is-active { color: var(--emerald); }
 .header--overlay.is-scrolled .nav-toggle span { background: var(--emerald-dark); }
 
+/* Before scroll: show bright/white logo, hide dark logo */
+.header--overlay .logo-light { display: block; }
+.header--overlay .logo-dark  { display: none; }
+
+/* After scroll: hide bright logo, show dark logo */
+.header--overlay.is-scrolled .logo-light { display: none; }
+.header--overlay.is-scrolled .logo-dark  { display: block; }
+
 /* 5. Hero with Widescreen Background Video */
 .hero {
   position: relative;
