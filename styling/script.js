@@ -134,3 +134,25 @@ updateSavings();
     form.reset();
   });
 });
+
+
+// 8. Soft scroll-in reveal for cards & sections
+const revealTargets = document.querySelectorAll(
+  ".card, .quote-card, .step, .stat, .profile-card, .deposit-card, .notice-banner"
+);
+
+revealTargets.forEach((el) => el.classList.add("reveal"));
+
+const observer = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+  { threshold: 0.12 }
+);
+
+revealTargets.forEach((el) => observer.observe(el));

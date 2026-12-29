@@ -663,3 +663,48 @@ a {
   .hero { padding: 130px 0 80px; }
   .download-item { flex-direction: column; align-items: flex-start; }
 }
+
+/* Smooth hover lift on cards & quotes */
+.card,
+.quote-card,
+.profile-card,
+.deposit-card,
+.download-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.card:hover,
+.quote-card:hover,
+.profile-card:hover,
+.deposit-card:hover,
+.download-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(2, 44, 34, 0.12);
+  border-color: rgba(212, 175, 55, 0.65);
+}
+
+/* Subtle button press feel */
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(0); }
+
+/* Smooth fade when switching calculator tabs */
+.calc__panel.is-active {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Scroll-reveal starting state */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
