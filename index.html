@@ -12,6 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styling/index.css"/>
+  <link rel="stylesheet" href="styling/photos.css" />
 </head>
 <body>
 
@@ -55,7 +56,7 @@
     <section class="hero">
 
     <video class="hero__video" autoplay muted loop playsinline poster="./images/hero-fallback.jpg">
-    <source src="./images/DRIFTING.mp4" type="video/mp4" />
+    <source src="./images/wazalendo.mp4" type="video/mp4" />
    </video>
    <!-- Dark Emerald Tint (keeps text easy to read) -->
    <div class="hero__overlay"></div>
@@ -116,6 +117,22 @@
       </div>
     </section>
 
+    <!-- Photo: Who We Are -->
+    <section class="section section--tinted">
+      <div class="container photo-split">
+        <div class="photo-split__frame">
+          <img src="./images/photos/branch-fort-portal.webp" alt="Members outside the Wazalendo SACCO Fort Portal City branch" loading="lazy" />
+          <span class="photo-caption">Fort Portal City Branch</span>
+        </div>
+        <div>
+          <span class="eyebrow eyebrow--dark">Who We Are</span>
+          <h2>Owned by the members it serves</h2>
+          <p>Every shareholder has one equal vote at our Annual General Meeting, and profits flow back as dividends and fair loan rates.</p>
+          <a href="about.html" class="btn btn--emerald">About Us</a>
+        </div>
+      </div>
+    </section>
+
     <!-- 3. Products Snapshot -->
     <section class="section">
       <div class="container">
@@ -127,6 +144,7 @@
 
         <div class="card-grid card-grid--3">
           <article class="card">
+            <div class="card__photo"><img src="./images/photos/branch-visit.webp" alt="Members and staff at a Wazalendo branch counter" loading="lazy" /></div>
             <div class="card__icon">01</div>
             <h3>Savings Accounts</h3>
             <p>Ordinary, Fixed Deposit, Target Goal, Junior, and Group/Chama accounts with competitive annual returns.</p>
@@ -138,6 +156,7 @@
           </article>
 
           <article class="card card--featured">
+            <div class="card__photo"><img src="./images/photos/farming.webp" alt="Member in uniform standing in a tomato greenhouse" loading="lazy" /></div>
             <div class="card__icon">02</div>
             <h3>Member Loans</h3>
             <p>Personal, Business/SME, Education, Agricultural, and Emergency loans with fair, predictable terms.</p>
@@ -149,6 +168,7 @@
           </article>
 
           <article class="card">
+            <div class="card__photo"><img src="./images/photos/agm-stage.webp" alt="Leaders on stage at the Wazalendo SACCO annual general meeting" loading="lazy" /></div>
             <div class="card__icon">03</div>
             <h3>Share Capital</h3>
             <p>Every share makes you a co-owner with AGM voting rights and a yearly share of the SACCO's surplus.</p>
@@ -324,6 +344,39 @@
       </div>
     </section>
 
+    <!-- Photo Gallery (click to enlarge) -->
+    <section class="section section--tinted">
+      <div class="container">
+        <div class="section__head">
+          <span class="eyebrow eyebrow--dark">In Pictures</span>
+          <h2>Out with our members</h2>
+        </div>
+        <div class="photo-grid">
+          <button type="button" class="photo-tile">
+            <img src="./images/photos/branch-opening.webp" alt="Members and leaders seated under a balloon arch" loading="lazy" />
+            <span class="photo-caption">Nakasongola branch opening</span>
+          </button>
+          <button type="button" class="photo-tile">
+            <img src="./images/photos/member-meeting.webp" alt="Members in uniform seated at an outdoor meeting" loading="lazy" />
+            <span class="photo-caption">Member mobilisation drive</span>
+          </button>
+          <button type="button" class="photo-tile">
+            <img src="./images/photos/womens-day.webp" alt="Women in uniform holding a Wazalendo SACCO banner" loading="lazy" />
+            <span class="photo-caption">International Women's Day</span>
+          </button>
+          <button type="button" class="photo-tile">
+            <img src="./images/photos/school-books-handover.webp" alt="Leaders looking through boxes of school books" loading="lazy" />
+            <span class="photo-caption">School books donation</span>
+          </button>
+        </div>
+      </div>
+      <dialog class="photo-box" id="photo-box" aria-label="Enlarged photo">
+        <img src="./images/photos/branch-opening.webp" alt="" loading="lazy" />
+        <p></p>
+        <button type="button" aria-label="Close photo">&#10005;</button>
+      </dialog>
+    </section>
+
     <!-- 7. Member Testimonials -->
     <section class="section">
       <div class="container">
@@ -415,5 +468,6 @@
     WhatsApp
   </a>
 <script src="./styling/script.js"></script>
+<script src="./styling/photos.js"></script>
 </body>
 </html>
