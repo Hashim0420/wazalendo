@@ -664,13 +664,64 @@ a {
   .download-item { flex-direction: column; align-items: flex-start; }
 }
 
-/* Smooth hover lift on cards & quotes */
+/* Silkier navbar glass transition */
+.header--overlay {
+  transition: background 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Soft, fluid hero entrance on page load */
+.hero__content > *,
+.hero-stat-card {
+  opacity: 0;
+  transform: translateY(22px);
+  animation: heroRise 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.hero__content > *:nth-child(1) { animation-delay: 0.08s; }
+.hero__content > *:nth-child(2) { animation-delay: 0.18s; }
+.hero__content > *:nth-child(3) { animation-delay: 0.28s; }
+.hero__content > *:nth-child(4) { animation-delay: 0.38s; }
+.hero__content > *:nth-child(5) { animation-delay: 0.46s; }
+.hero-stat-card { animation-delay: 0.32s; }
+
+@keyframes heroRise {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Smooth scroll-reveal (longer glide, soft landing) */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger cards inside the same grid row */
+.reveal:nth-child(2) { transition-delay: 0.09s; }
+.reveal:nth-child(3) { transition-delay: 0.18s; }
+.reveal:nth-child(4) { transition-delay: 0.27s; }
+
+/* Fluid hover lift */
 .card,
 .quote-card,
 .profile-card,
 .deposit-card,
-.download-item {
-  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+.download-item,
+.btn {
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+              border-color 0.35s ease,
+              background 0.3s ease;
 }
 
 .card:hover,
@@ -678,33 +729,10 @@ a {
 .profile-card:hover,
 .deposit-card:hover,
 .download-item:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 36px rgba(2, 44, 34, 0.12);
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(2, 44, 34, 0.12);
   border-color: rgba(212, 175, 55, 0.65);
 }
 
-/* Subtle button press feel */
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
-
-/* Smooth fade when switching calculator tabs */
-.calc__panel.is-active {
-  animation: fadeIn 0.3s ease;
-}
-
-@keyframes fadeIn {
-  from { opacity: 0; transform: translateY(6px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-
-/* Scroll-reveal starting state */
-.reveal {
-  opacity: 0;
-  transform: translateY(20px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-
-.reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}

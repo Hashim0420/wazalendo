@@ -133,7 +133,7 @@ updateSavings();
     alert("Thank you! Your submission has been received. Our team will reach out shortly.");
     form.reset();
   });
-});
+})
 
 
 // 8. Soft scroll-in reveal for cards & sections
