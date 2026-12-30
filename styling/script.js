@@ -159,3 +159,29 @@ const observer = new IntersectionObserver(
 );
 
 revealTargets.forEach((el) => observer.observe(el));
+
+// 9. Social icons that rise up from the floating button
+const social = document.getElementById("social");
+const socialToggle = document.getElementById("social-toggle");
+
+if (social && socialToggle) {
+  const setSocialOpen = (isOpen) => {
+    social.classList.toggle("is-open", isOpen);
+    socialToggle.setAttribute("aria-expanded", String(isOpen));
+  };
+
+  // Click the button: open if closed, close if open
+  socialToggle.addEventListener("click", () => {
+    setSocialOpen(!social.classList.contains("is-open"));
+  });
+
+  // Click anywhere else on the page: close
+  document.addEventListener("click", (e) => {
+    if (!social.contains(e.target)) setSocialOpen(false);
+  });
+
+  // Press Escape: close
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") setSocialOpen(false);
+  });
+}
