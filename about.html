@@ -274,9 +274,18 @@
     </div>
   </footer>
 
-  <a href="https://wa.me/256700000000" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
-    WhatsApp
-  </a>
+  <!-- Floating social button: click it and the icons rise up in a column -->
+  <div class="social" id="social">
+    <div class="social__menu" id="social-menu">
+      <!-- TODO: replace each "#" below with your real page link -->
+      <a href="#" class="social__link social__link--instagram" target="_blank" rel="noopener" aria-label="Instagram"><img src="images/icon-instagram.svg" alt="" /></a>
+      <a href="#" class="social__link social__link--facebook" target="_blank" rel="noopener" aria-label="Facebook"><img src="images/icon-facebook.svg" alt="" /></a>
+      <a href="#" class="social__link social__link--x" target="_blank" rel="noopener" aria-label="X"><img src="images/icon-x.svg" alt="" /></a>
+      <a href="#" class="social__link social__link--tiktok" target="_blank" rel="noopener" aria-label="TikTok"><img src="images/icon-tiktok.svg" alt="" /></a>
+      <a href="https://wa.me/256700000000" class="social__link social__link--whatsapp" target="_blank" rel="noopener" aria-label="WhatsApp"><img src="images/icon-whatsapp.svg" alt="" /></a>
+    </div>
+    <button type="button" class="whatsapp-fab" id="social-toggle" aria-expanded="false" aria-controls="social-menu">Connect</button>
+  </div>
   <script src="./styling/script.js"></script>
 </body>
 </html>
