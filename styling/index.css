@@ -515,21 +515,77 @@ a {
 .footer__bottom { border-top: 1px solid rgba(255, 255, 255, 0.12); padding: 18px 0; font-size: 0.84rem; color: #a7f3d0; }
 .footer__bottom-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
-.whatsapp-fab {
+/* The wrapper holds the icons and the button, and pins both to the corner */
+.social {
   position: fixed;
   right: 20px;
   bottom: 20px;
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 12px;
+  pointer-events: none; /* the empty space around the icons must not block clicks on the page */
+}
+
+.whatsapp-fab {
   background: #16a34a;
   color: var(--white);
+  font-family: inherit;
   font-weight: 700;
   font-size: 0.88rem;
+  line-height: inherit;
   padding: 12px 18px;
+  border: none;
   border-radius: 999px;
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  z-index: 90;
+  cursor: pointer;
+  pointer-events: auto;
 }
 
 .whatsapp-fab:hover { background: #15803d; }
+
+/* Closed: the icons are invisible and sit a little lower */
+.social__menu {
+  display: flex;
+  flex-direction: column; /* this line makes them vertical */
+  gap: 8px;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+
+/* Open: script.js adds "is-open" to the wrapper, and the icons rise up */
+.social.is-open .social__menu {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.social__link {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.social__link img { width: 20px; height: 20px; }
+.social__link:hover { filter: brightness(1.15); }
+
+.social__link--whatsapp { background: #16a34a; }
+.social__link--tiktok { background: #010101; }
+.social__link--x { background: #333333; }
+.social__link--facebook { background: #1877f2; }
+.social__link--instagram { background: #d62976; }
+
+/* A phone turned sideways is too short for a column, so use a row there */
+@media (max-height: 460px) {
+  .social__menu { flex-direction: row; }
+}
 
 /* 11. Inner Pages */
 .page-header { background: linear-gradient(135deg, var(--emerald-dark) 0%, var(--emerald) 100%); color: var(--white); padding: 64px 0; }
